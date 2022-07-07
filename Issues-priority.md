@@ -12,7 +12,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 5 (server statistics isn't so important)                // TODO: it fires RateHTTPRequest which will stop if shift has a cutscene. Power update will not be sent to the server!
 * 5 (not essential)       // TODO: original game doesn't overlap object area when showing sign
 * 4 (return for multiplayer) // TODO: can stop work if different Junis enter different shifts
-* 6 (why not)        // TODO: send signal to server if no cutscene is shown?
+* 4 (not so necessary, since exit signals are sent)        // TODO: send signal to server if no cutscene is shown?
 * 5 (when have time to polish)        // TODO: rock particles
 * 3 (meh)    // TODO: refactor: make this class abstract, move implementation to derived SymbolPassword
 * 5 (when have time to polish)        // TODO: not very accurate (no reappear, different speed, etc). Rewrite if required.
