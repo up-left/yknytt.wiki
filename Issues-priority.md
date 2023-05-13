@@ -34,8 +34,8 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 4 (can be optimized, but I don't know will level list be multithreaded or not) // TODO: process all found entries at once?
 * 4 (same) // TODO: with multithreading local level can be added later than remote, and it won't be shown as downloaded
 * 5 (when have time to polish) // TODO: increment count only on first download (use RateAdded event)
-* 7 (map behavior is odd now)       // TODO: wrong positioning sometimes
-* 7 (same)       // TODO: scale with current center of the map, not current area of the game
+* ~~7 (map behavior is odd now)       // TODO: wrong positioning sometimes~~
+* ~~7 (same)       // TODO: scale with current center of the map, not current area of the game~~
 * 7 (don't know how to rearrange buttons. if player has a map, he can't walk slowly)    // TODO: temporary solution. Maybe take some space from "down" button?
 
 **issies**
@@ -56,6 +56,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 8 Credits screen
 * 10 complete all object banks
 * ~~8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall~~
+* 6 Avoid hiding text area when keyboard is shown on phones
 
 **wiki**
 * 7 some creatures can get stuck
