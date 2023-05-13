@@ -2,7 +2,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 
 **priority (comment) TODO**
 * 7 (should be done)        // TODO: return true for polygons which are almost convex, or their recesses are too small
-* ~~ 6 (may be get rid of fade in/fade out cutscene enter, leave only one step)        // TODO: how not to blink? ~~
+* ~~6 (may be get rid of fade in/fade out cutscene enter, leave only one step)        // TODO: how not to blink?~~
 * 5 (return then reproduced)		// TODO: if enter an area just after respawn, objects may stay at old positions, not at starting positions
 * 5 (return then reproduced)		// TODO: if respawn executes during save, Juni may save position, but not area coordinates (check again, hard to reproduce)
 * 6 (do it just in case, for closed filesystem troubleshooting)        // TODO: also remove .part files which might left after an unfinished download
@@ -55,11 +55,11 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 8 UI improvements for RatePanel
 * 8 Credits screen
 * 10 complete all object banks
-* ~~ 8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall ~~
+* ~~8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall~~
 
 **wiki**
 * 7 some creatures can get stuck
 * 10 tweak Juni's hitbox to pass all thin corridors
-* ~~ 7 some levels cannot be loaded ~~
+* ~~7 some levels cannot be loaded~~
 * 6 Automation doesn't work correctly, but it's very hard to tweak
 * 7 tweak tileset generation, and test it (solid tiles test.knytt.bin). get rid of new teleport bugs.
