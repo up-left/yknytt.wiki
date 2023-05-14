@@ -44,7 +44,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 6 () Hide settings per-platform
 * 7 (looks raw now) Touchscreen controls icons
 * 7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting
-* ~~7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox~~
+* 7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox
 * 7 (decide where optimization must be placed) Make "Optimize" button for a level
 * 10 (contact Godot developers to fix this issue, can't release Windows version without it) Game skips pressed keys
 * 10 (see a lot of examples in wiki) Tweak Juni movement
