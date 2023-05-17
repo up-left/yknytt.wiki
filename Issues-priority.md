@@ -3,7 +3,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 **priority (comment) TODO**
 * 7 (should be done)        // TODO: return true for polygons which are almost convex, or their recesses are too small
 * ~~6 (may be get rid of fade in/fade out cutscene enter, leave only one step)        // TODO: how not to blink?~~
-* 5 (return then reproduced)		// TODO: if enter an area just after respawn, objects may stay at old positions, not at starting positions
+* 7 (return)		// TODO: if enter an area just after respawn, objects may stay at old positions, not at starting positions
 * 5 (return then reproduced)		// TODO: if respawn executes during save, Juni may save position, but not area coordinates (check again, hard to reproduce)
 * 6 (do it just in case, for closed filesystem troubleshooting)        // TODO: also remove .part files which might left after an unfinished download
 * 3 (meh)           // TODO: duplicate code with JuniValues
@@ -48,7 +48,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 7 (decide where optimization must be placed) Make "Optimize" button for a level
 * 10 (contact Godot developers to fix this issue, can't release Windows version without it) Game skips pressed keys
 * 10 (see a lot of examples in wiki) Tweak Juni movement
-* 10 (slopes handling is just bad) Slopes are utterly broken once again
+* ~~10 (slopes handling is just bad) Slopes are utterly broken once again~~
 
 **not in issues**
 * 9 make main menu buttons bigger, too small for phones
@@ -57,6 +57,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 10 complete all object banks
 * 8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall
 * 6 Avoid hiding text area when keyboard is shown on phones
+* 6 Keyboard accessable screens 
 
 **wiki**
 * 7 some creatures can get stuck
