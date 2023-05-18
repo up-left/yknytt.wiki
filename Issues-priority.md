@@ -56,7 +56,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 8 Credits screen
 * 10 complete all object banks
 * 8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall
-* 6 Avoid hiding text area when keyboard is shown on phones
+* ~~6 Avoid hiding text area when keyboard is shown on phones~~
 * 6 Keyboard accessable screens 
 
 **wiki**
