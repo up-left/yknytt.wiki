@@ -30,7 +30,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * **6 (tweak bullet physics)        // TODO: more accurate values**
 * 5 (when have time to polish)            // TODO: turn off collisions for Juni's soul if a bullet should go through her (like in original game)
 * 4 (not a bottleneck)        // TODO: O(n^2) check, maybe replace with ObjectSelector Register/Unregister/GetSize?
-* **6 (not sure if optimize button is essential or not)        // TODO: waiting animation**
+* ~~6 (not sure if optimize button is essential or not)        // TODO: waiting animation~~
 * 4 (can be optimized, but I don't know will level list be multithreaded or not) // TODO: process all found entries at once?
 * 4 (same) // TODO: with multithreading local level can be added later than remote, and it won't be shown as downloaded
 * 5 (when have time to polish) // TODO: increment count only on first download (use RateAdded event)
