@@ -1,7 +1,7 @@
 TODOs, issues and their priority. Tasks with priority > 5 must be resolved in first beta version.
 
 **priority (comment) TODO**
-* **7 (should be done)        // TODO: return true for polygons which are almost convex, or their recesses are too small**
+* ~~7 (should be done)        // TODO: return true for polygons which are almost convex, or their recesses are too small~~
 * ~~6 (may be get rid of fade in/fade out cutscene enter, leave only one step)        // TODO: how not to blink?~~
 * ~~7 (return)		// TODO: if enter an area just after respawn, objects may stay at old positions, not at starting positions~~
 * 5 (return then reproduced)		// TODO: if respawn executes during save, Juni may save position, but not area coordinates (check again, hard to reproduce)
@@ -41,7 +41,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 **issies**
 * **7 (why not) Implement async area loading**
 * **7 (should be done) Device ID for joystick + Control presets**
-* **6 () Hide settings per-platform**
+* ~~6 () Hide settings per-platform~~
 * **7 (looks raw now) Touchscreen controls icons**
 * ~~7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting~~
 * **7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox**
@@ -64,4 +64,4 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~10 tweak Juni's hitbox to pass all thin corridors~~
 * ~~7 some levels cannot be loaded~~
 * **6 Automation doesn't work correctly, but it's very hard to tweak**
-* **7 tweak tileset generation, and test it (solid tiles test.knytt.bin). get rid of new teleport bugs.**
+* ~~7 tweak tileset generation, and test it (solid tiles test.knytt.bin). get rid of new teleport bugs.~~
