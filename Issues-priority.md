@@ -5,7 +5,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 (may be get rid of fade in/fade out cutscene enter, leave only one step)        // TODO: how not to blink?~~
 * ~~7 (return)		// TODO: if enter an area just after respawn, objects may stay at old positions, not at starting positions~~
 * 5 (return then reproduced)		// TODO: if respawn executes during save, Juni may save position, but not area coordinates (check again, hard to reproduce)
-* **6 (do it just in case, for closed filesystem troubleshooting)        // TODO: also remove .part files which might left after an unfinished download**
+* ~~6 (do it just in case, for closed filesystem troubleshooting)        // TODO: also remove .part files which might left after an unfinished download~~
 * 3 (meh)           // TODO: duplicate code with JuniValues
 * 4 (too hard and rare, but can break a level)                // TODO: delete by collision shape
 * **7 (ask egomassive)        // TODO: what's the purpose of this object? Why don't just set ambient track to 0?**
