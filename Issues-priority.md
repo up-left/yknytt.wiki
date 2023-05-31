@@ -59,7 +59,9 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 Avoid hiding text area when keyboard is shown on phones~~
 * **6 Keyboard accessable screens**
 * ~~7 Holding umbrella key should be like holding jump key~~
-* **6 SceneParticles: disappear slowly, set max distance, collide with waterA**
+* **6 SceneParticles: disappear slowly, set max distance, collide with water**
+* **7 optimize -> back -> enter again**
+* **7 cutscene crash in teenkidgslsgssg**
 
 **wiki**
 * **7 some creatures can get stuck**
