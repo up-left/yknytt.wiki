@@ -58,7 +58,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * **8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall**
 * ~~6 Avoid hiding text area when keyboard is shown on phones~~
 * **6 Keyboard accessable screens**
-* **7 Holding umbrella key should be like holding jump key**
+* ~~7 Holding umbrella key should be like holding jump key~~
 * **6 SceneParticles: disappear slowly, set max distance, collide with waterA**
 
 **wiki**
