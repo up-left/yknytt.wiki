@@ -18,7 +18,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 5 (when have time to polish)        // TODO: not very accurate (no reappear, different speed, etc). Rewrite if required.
 * 5 (works fine, but behaviour can be slightly different in hard levels) // TODO: replace this magic formula with more correct and fps-independent behaviour
 * 4 (background load may be useful, but it's much of work)    // TODO: load textures in _Initialize and loadArea in a background thread, because loading may take a long time
-* 5 (bank 7 object coloring is rare)                // TODO: make all images from bank 7 white (modulate can't be applied to black color)
+* ~~5 (bank 7 object coloring is rare)                // TODO: make all images from bank 7 white (modulate can't be applied to black color)~~
 * ~~8 (investigate how to write workaround. test on frozen mountain 2)            // TODO: some custom objects are loaded as black squares on Android. Check if it's true on every Android or not~~
 * 4 (when have time to polish)    // TODO: original CeilingDropCrawler has different timer behavior, which shoots immediately after entering the radar area
 * 5 (when have time to polish)        // TODO: play "Fire Hit" in FireBullet, not "Fire Hit Lite": for MultiShots and DropCrawlers
@@ -59,7 +59,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 Avoid hiding text area when keyboard is shown on phones~~
 * **6 Keyboard accessable screens**
 * ~~7 Holding umbrella key should be like holding jump key~~
-* **6 SceneParticles: disappear slowly, set max distance, collide with water**
+* ~~6 SceneParticles: disappear slowly, set max distance, collide with water~~
 * **7 optimize -> back -> enter again**
 * **7 cutscene crash in teenkidgslsgssg**
 
