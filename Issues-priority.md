@@ -52,7 +52,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 
 **not in issues**
 * ~~9 make main menu buttons bigger, too small for phones~~
-* **8 UI improvements for RatePanel**
+* ~~8 UI improvements for RatePanel~~
 * **8 Credits screen**
 * ~~10 complete all object banks~~
 * **8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall**
