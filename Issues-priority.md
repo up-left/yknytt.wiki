@@ -62,6 +62,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 SceneParticles: disappear slowly, set max distance, collide with water~~
 * **7 optimize -> back -> enter again**
 * **7 cutscene crash in teenkidgslsgssg**
+* **6 disable smooth scaling when touch panel is on**
 
 **wiki**
 * **7 some creatures can get stuck**
