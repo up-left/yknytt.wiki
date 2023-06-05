@@ -45,19 +45,19 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * **7 (looks raw now) Touchscreen controls icons**
 * ~~7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting~~
 * **7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox**
-* **7 (decide where optimization must be placed) Make "Optimize" button for a level**
+* ~~7 (decide where optimization must be placed) Make "Optimize" button for a level~~
 * **10 (contact Godot developers to fix this issue, can't release Windows version without it) Game skips pressed keys**
 * ~~10 (see a lot of examples in wiki) Tweak Juni movement~~
 * ~~10 (slopes handling is just bad) Slopes are utterly broken once again~~
 
 **not in issues**
-* **9 make main menu buttons bigger, too small for phones**
+* ~~9 make main menu buttons bigger, too small for phones~~
 * **8 UI improvements for RatePanel**
 * **8 Credits screen**
 * ~~10 complete all object banks~~
 * **8 I'm very sceptical about relying on physics/common/physics_fps when decididing to jump or to fall**
 * ~~6 Avoid hiding text area when keyboard is shown on phones~~
-* **6 Keyboard accessable screens**
+* ~~6 Keyboard accessable screens~~
 * ~~7 Holding umbrella key should be like holding jump key~~
 * ~~6 SceneParticles: disappear slowly, set max distance, collide with water~~
 * **7 optimize -> back -> enter again**
