@@ -40,7 +40,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 
 **issies**
 * ~~7 (why not) Implement async area loading~~
-* **7 (should be done) Device ID for joystick + Control presets**
+* ~~7 (should be done) Device ID for joystick + Control presets~~
 * ~~6 () Hide settings per-platform~~
 * **7 (looks raw now) Touchscreen controls icons**
 * ~~7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting~~
