@@ -42,7 +42,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~7 (why not) Implement async area loading~~
 * ~~7 (should be done) Device ID for joystick + Control presets~~
 * ~~6 () Hide settings per-platform~~
-* **7 (looks raw now) Touchscreen controls icons**
+* ~~7 (looks raw now) Touchscreen controls icons~~
 * ~~7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting~~
 * **7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox**
 * ~~7 (decide where optimization must be placed) Make "Optimize" button for a level~~
@@ -60,9 +60,9 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 Keyboard accessable screens~~
 * ~~7 Holding umbrella key should be like holding jump key~~
 * ~~6 SceneParticles: disappear slowly, set max distance, collide with water~~
-* **7 optimize -> back -> enter again**
+* ~~7 optimize -> back -> enter again~~
 * **7 cutscene crash in teenkidgslsgssg**
-* **6 disable smooth scaling when touch panel is on**
+* ~~6 disable smooth scaling when touch panel is on~~
 
 **wiki**
 * **7 some creatures can get stuck**
