@@ -61,7 +61,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~7 Holding umbrella key should be like holding jump key~~
 * ~~6 SceneParticles: disappear slowly, set max distance, collide with water~~
 * ~~7 optimize -> back -> enter again~~
-* **7 cutscene crash in teenkidgslsgssg**
+* ~~7 cutscene crash in teenkidgslsgssg~~
 * ~~6 disable smooth scaling when touch panel is on~~
 
 **wiki**
