@@ -28,7 +28,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 5 (when have time to polish)        // TODO: push out like in KS+, to not get stuck
 * **6 (tweak bullet physics)    // TODO: more accurate value when gravity != 0!**
 * **6 (tweak bullet physics)        // TODO: more accurate values**
-* 5 (when have time to polish)            // TODO: turn off collisions for Juni's soul if a bullet should go through her (like in original game)
+* ~~5 (when have time to polish)            // TODO: turn off collisions for Juni's soul if a bullet should go through her (like in original game)~~
 * 4 (not a bottleneck)        // TODO: O(n^2) check, maybe replace with ObjectSelector Register/Unregister/GetSize?
 * ~~6 (not sure if optimize button is essential or not)        // TODO: waiting animation~~
 * 4 (can be optimized, but I don't know will level list be multithreaded or not) // TODO: process all found entries at once?
@@ -44,7 +44,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * ~~6 () Hide settings per-platform~~
 * ~~7 (looks raw now) Touchscreen controls icons~~
 * ~~7 (rain is too heavy for old androids. may be just optimize it) "Low" graphics setting~~
-* **7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox**
+* ~~7 (investigate what hitbox is suitable) Use a different collision shape for Juni's hitbox~~
 * ~~7 (decide where optimization must be placed) Make "Optimize" button for a level~~
 * **10 (contact Godot developers to fix this issue, can't release Windows version without it) Game skips pressed keys**
 * ~~10 (see a lot of examples in wiki) Tweak Juni movement~~
