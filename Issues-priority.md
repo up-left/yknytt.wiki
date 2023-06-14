@@ -20,7 +20,7 @@ TODOs, issues and their priority. Tasks with priority > 5 must be resolved in fi
 * 4 (background load may be useful, but it's much of work)    // TODO: load textures in _Initialize and loadArea in a background thread, because loading may take a long time
 * ~~5 (bank 7 object coloring is rare)                // TODO: make all images from bank 7 white (modulate can't be applied to black color)~~
 * ~~8 (investigate how to write workaround. test on frozen mountain 2)            // TODO: some custom objects are loaded as black squares on Android. Check if it's true on every Android or not~~
-* 4 (when have time to polish)    // TODO: original CeilingDropCrawler has different timer behavior, which shoots immediately after entering the radar area
+* ~~4 (when have time to polish)    // TODO: original CeilingDropCrawler has different timer behavior, which shoots immediately after entering the radar area~~
 * 5 (when have time to polish)        // TODO: play "Fire Hit" in FireBullet, not "Fire Hit Lite": for MultiShots and DropCrawlers
 * 3 (when have time to polish)       // TODO: different FPS in the original game
 * 3 (don't remember why speed should be changed)    // TODO: change speed in CloseEvent
