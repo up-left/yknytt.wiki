@@ -30,8 +30,11 @@ Feel free to report any bug you found in levels on the issues page. It would be 
 
 <details>
 <summary>Where to find save files</summary>
+
 On Windows: `Users/[User]/AppData/Roaming/Godot/app_userdata/YKnytt/Saves/`
+
 On Linux: `~/.local/share/godot/app_userdata/YKnytt/Saves/`
+
 On mobiles: open the console by pressing [down] + [info] + [jump] simultaneously, and type `save copy`. You will get a save file in your clipboard.
 </details>
 
